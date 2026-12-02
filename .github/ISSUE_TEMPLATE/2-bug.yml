@@ -1,0 +1,50 @@
+name: 버그 신고 (fix)
+description: 의도와 다르게 동작하는 문제를 알릴 때
+title: "fix: "
+type: fix
+body:
+  - type: markdown
+    attributes:
+      value: |
+        제목은 `fix: 증상` 형식으로 써 주세요.
+        로그나 스크린샷에 **실제 API 키·개인정보**가 들어가지 않았는지 꼭 확인해 주세요.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: 어떤 문제인가요?
+      placeholder: 스트리밍 응답에서 토큰 일부가 복원되지 않고 [이름_1] 그대로 보인다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 방법
+      value: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 기대한 결과
+      placeholder: 응답 전체가 원래 이름으로 복원되어 보여야 한다.
+    validations:
+      required: true
+
+  - type: input
+    id: env
+    attributes:
+      label: 환경
+      description: 브랜치, OS, 브라우저 등
+      placeholder: "main / Windows 11 / Chrome"
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: 로그·스크린샷
+      description: 에러 메시지는 그대로 붙여 넣어 주세요.

@@ -1,0 +1,43 @@
+name: 기능 추가·변경 (feat)
+description: 새 기능을 만들거나 기존 기능의 동작을 바꿀 때
+title: "feat: "
+type: feat
+body:
+  - type: markdown
+    attributes:
+      value: |
+        제목은 `feat: 설명` 형식으로 써 주세요.
+        오른쪽에서 **담당자(Assignees)**와 **우선순위 라벨(P0~P2)**을 지정해 주세요.
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: 무엇을 만드나요?
+      description: 한두 줄로 적어 주세요.
+      placeholder: 스트리밍 응답 속 토큰을 원래 값으로 복원하는 API를 만든다.
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: 할 일
+      description: 체크리스트로 나눠 주세요.
+      value: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 완료 기준
+      description: 무엇이 되면 끝인가요?
+      placeholder: "[이름_1]이 들어간 응답이 사용자 화면에는 원래 이름으로 스트리밍된다."
+
+  - type: textarea
+    id: refs
+    attributes:
+      label: 참고
+      description: 노션 문서, 관련 이슈, 디자인 링크 등

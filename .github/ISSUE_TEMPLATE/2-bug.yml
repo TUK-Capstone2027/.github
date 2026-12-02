@@ -2,6 +2,7 @@ name: 버그 신고 (fix)
 description: 의도와 다르게 동작하는 문제를 알릴 때
 title: "fix: "
 type: fix
+projects: ["TUK-Capstone2027/1"]
 body:
   - type: markdown
     attributes:

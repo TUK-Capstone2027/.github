@@ -1,8 +1,8 @@
 name: 기능 추가·변경 (feat)
 description: 새 기능을 만들거나 기존 기능의 동작을 바꿀 때
-projects: ["TUK-Capstone2027/1"]
 title: "feat: "
 type: feat
+projects: ["TUK-Capstone2027/1"]
 body:
   - type: markdown
     attributes:

@@ -231,5 +231,5 @@ feat: 이것저것    ← 내용이 없음
 | `chat-web` | 사용자 채팅 웹 | TypeScript, React |
 | `admin-desktop` | 관리자 데스크톱 앱 | TypeScript, Electron |
 | `infra` | Docker Compose, 배포 설정 | YAML, Shell |
-| `deliverables` | 제안서, 발표자료 등 학교 제출물 | - |
+| `docs` | 제안서, 발표자료 등 학교 제출물 | - |
 | `.github` | 이 문서, 이슈·PR 템플릿 | - |

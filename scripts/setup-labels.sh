@@ -8,7 +8,7 @@
 # 실행:  bash scripts/setup-labels.sh
 
 ORG="TUK-Capstone2027"
-REPOS="gateway-server detection-engine ml-experiments chat-web admin-desktop infra deliverables .github"
+REPOS="gateway-server detection-engine ml-experiments chat-web admin-desktop infra docs .github"
 
 # 지울 기본 라벨 (Issue Type과 겹치거나 4인 팀에 필요 없는 것)
 #   남기는 기본 라벨: duplicate, wontfix

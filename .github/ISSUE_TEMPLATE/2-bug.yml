@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         제목은 `fix: 증상` 형식으로 써 주세요.
-        로그나 스크린샷에 실제 API 키나 개인정보가 들어가지 않았는지 꼭 확인해 주세요.
+        로그나 스크린샷에 **실제 API 키나 개인정보**가 들어가지 않았는지 꼭 확인해 주세요.
 
   - type: textarea
     id: problem

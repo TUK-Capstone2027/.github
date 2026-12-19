@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         이 템플릿은 Type이 자동으로 붙지 않습니다.
-        오른쪽 Type에서 refactor, design, docs, test, chore, ci 중 하나를 골라 주세요.
+        오른쪽 **Type**에서 refactor, design, docs, test, chore, ci 중 하나를 골라 주세요.
         제목은 `타입: 설명` 형식으로 써 주세요. 예) `refactor: 탐지 서비스 클래스 분리`
 
   - type: textarea

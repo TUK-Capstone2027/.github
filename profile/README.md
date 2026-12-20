@@ -112,6 +112,12 @@ flowchart LR
 
 ---
 
+## 🚀 처음 시작하기
+
+클론부터 모든 서비스 실행까지는 [ONBOARDING.md](https://github.com/TUK-Capstone2027/.github/blob/main/ONBOARDING.md)를 순서대로 따라 해 주세요.
+
+---
+
 ## 🤝 협업 규칙
 
 이슈, 브랜치, 커밋, PR 규칙은 [CONTRIBUTING.md](https://github.com/TUK-Capstone2027/.github/blob/main/CONTRIBUTING.md)를 참고해 주세요.

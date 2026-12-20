@@ -161,9 +161,10 @@ feat: 이것저것    ← 내용이 없음
 | 레포 | 도구 | 들여쓰기 |
 |---|---|---|
 | gateway-server (Java) | IntelliJ 기본 포매터 (Spotless 도입 검토) | 4칸 |
-| chat-web, admin-desktop (TS) | ESLint + Prettier (chat-web은 Prettier 추가 예정) | 2칸 |
-| detection-engine, ml-experiments (Python) | Ruff (도입 예정) | 4칸 |
+| chat-web, admin-desktop (TS) | ESLint + Prettier (`npm run format`) | 2칸 |
+| detection-engine, ml-experiments (Python) | Ruff (`ruff format .`) | 4칸 |
 
+- 프론트엔드와 Python 레포는 CI가 포맷을 검사합니다. 실패하면 위 명령을 실행하고 다시 커밋합니다.
 - 줄바꿈은 LF, 인코딩은 UTF-8입니다. (`.gitattributes`로 통일)
 
 ### 이름 규칙
